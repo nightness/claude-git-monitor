@@ -1,0 +1,24 @@
+{
+  "name": "claude-git-monitor",
+  "version": "0.1.0",
+  "description": "Real-time git state monitoring MCP server and plugin for Claude Code",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "git-monitor-mcp": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "chokidar": "^4.0.3",
+    "simple-git": "^3.27.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  }
+}

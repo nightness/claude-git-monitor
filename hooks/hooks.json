@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "${CLAUDE_PLUGIN_ROOT}/bin/session-git-init.sh",
+        "timeout": 10
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "type": "command",
+        "command": "${CLAUDE_PLUGIN_ROOT}/bin/on-git-change.sh",
+        "timeout": 10
+      }
+    ]
+  }
+}

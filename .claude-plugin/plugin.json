@@ -1,0 +1,9 @@
+{
+  "name": "git-monitor",
+  "description": "Real-time git state monitoring for Claude Code — tracks branches, divergence, staging, stashes, and file changes with automatic notifications",
+  "version": "0.1.0",
+  "author": {
+    "name": "nightness"
+  },
+  "license": "MIT"
+}

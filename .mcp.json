@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "git-monitor": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/server.js"],
+      "env": {
+        "GIT_MONITOR_REPO": "${CLAUDE_PROJECT_DIR}"
+      }
+    }
+  }
+}
